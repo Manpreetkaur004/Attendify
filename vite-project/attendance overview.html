@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Atendify Platform</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0da6f2",
+              "background-light": "#f5f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-black dark:text-white">
+<div class="flex min-h-screen w-full">
+<aside class="w-64 flex-col bg-background-light dark:bg-background-dark p-4 hidden lg:flex border-r border-black/10 dark:border-white/10">
+<div class="flex items-center gap-3 mb-8">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6WA3I_rDtONHk0VsDfVYrXdIy3KrjNTuG8qUQs_ct2bRLRSbg1Ppzk-SYqh7QTxvZ6jizGf1Qz-U6IYaldmHhOOpRBZ8enGT0a_Kp_6HuHgTnbssXM0QHmqcajHIqTl8qG0iUiEbL3YYHvBHqoPOTroMZ5j4_n2SJ0G2L_VsLyq0eol9yy9KFzyBGbadwXiU8WL3BMUZO4EagBEn7VBEsR7GJT7zwxwPzQbj1gvDeteNJdYgUyhTPtkZ5dzgQE0ogf3Lkswtfz5El");'></div>
+<h1 class="text-lg font-bold">Sophia Clark</h1>
+</div>
+<nav class="flex flex-col gap-2 flex-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span>Attendance</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span>Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">robot</span>
+<span> AI Assistant</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">message</span>
+<span> Queries to HOD</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">messages</span>
+<span>Messages</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">book</span>
+<span>Subjects</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span>Notifications</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">pages</span>
+<span>Medical Leave</span>
+</a>
+</nav>
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-4 sm:p-6 lg:p-8">
+<h1 class="text-3xl font-bold mb-8"> Student Dashboard</h1>
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+<div class="xl:col-span-2 flex flex-col gap-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl border border-black/10 dark:border-white/10 flex flex-col items-center justify-center">
+<p class="text-lg font-semibold mb-4 text-black/60 dark:text-white/60">Overall Attendance</p>
+<div class="relative size-48">
+<svg class="size-full" height="36" viewBox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+<circle class="stroke-current text-black/10 dark:text-white/10" cx="18" cy="18" fill="none" r="16" stroke-width="2"></circle>
+<circle class="stroke-current text-primary" cx="18" cy="18" fill="none" r="16" stroke-dasharray="100" stroke-dashoffset="15" stroke-linecap="round" stroke-width="2"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="text-4xl font-bold">85%</span>
+</div>
+</div>
+<p class="mt-4 text-black/60 dark:text-white/60">Good job! Keep it up.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl border border-black/10 dark:border-white/10 flex flex-col">
+<h2 class="text-lg font-semibold mb-4 text-black/80 dark:text-white/80">Subject-wise Analytics</h2>
+<div class="flex-1 flex flex-col justify-end gap-2">
+<div class="grid grid-cols-5 gap-4 items-end h-48">
+<div class="flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-lg h-full flex items-end">
+<div class="bg-primary w-full rounded-lg" style="height: 80%;"></div>
+</div>
+<p class="text-sm font-medium text-black/60 dark:text-white/60">DBMS</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-lg h-full flex items-end">
+<div class="bg-primary w-full rounded-lg" style="height: 90%;"></div>
+</div>
+<p class="text-sm font-medium text-black/60 dark:text-white/60">OS</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-lg h-full flex items-end">
+<div class="bg-primary w-full rounded-lg" style="height: 75%;"></div>
+</div>
+<p class="text-sm font-medium text-black/60 dark:text-white/60">DSA</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-lg h-full flex items-end">
+<div class="bg-primary w-full rounded-lg" style="height: 95%;"></div>
+</div>
+<p class="text-sm font-medium text-black/60 dark:text-white/60">CN</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-lg h-full flex items-end">
+<div class="bg-primary w-full rounded-lg" style="height: 85%;"></div>
+</div>
+<p class="text-sm font-medium text-black/60 dark:text-white/60">SE</p>
+</div>
+</div>
+</div>
+<button class="mt-4 text-sm font-semibold text-primary self-start">View Detailed Analytics</button>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl border border-black/10 dark:border-white/10">
+<h2 class="text-lg font-semibold mb-4 text-black/80 dark:text-white/80">Recent Classes</h2>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="border-b border-black/10 dark:border-white/10">
+<th class="p-3 text-sm font-semibold text-black/60 dark:text-white/60">Subject</th>
+<th class="p-3 text-sm font-semibold text-black/60 dark:text-white/60">Date</th>
+<th class="p-3 text-sm font-semibold text-black/60 dark:text-white/60 text-center">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-black/10 dark:border-white/10">
+<td class="p-3">Database Management Systems</td>
+<td class="p-3 text-black/60 dark:text-white/60">2024-03-15</td>
+<td class="p-3 text-center">
+<span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-500/20 text-green-500">Present</span>
+</td>
+</tr>
+<tr class="border-b border-black/10 dark:border-white/10">
+<td class="p-3">Operating Systems</td>
+<td class="p-3 text-black/60 dark:text-white/60">2025-03-14</td>
+<td class="p-3 text-center">
+<span class="px-3 py-1 text-xs font-semibold rounded-full bg-red-500/20 text-red-500">Absent</span>
+</td>
+</tr>
+<tr class="border-b border-black/10 dark:border-white/10">
+<td class="p-3">Data Structures and Algorithms</td>
+<td class="p-3 text-black/60 dark:text-white/60">2025-03-13</td>
+<td class="p-3 text-center">
+<span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-500/20 text-green-500">Present</span>
+</td>
+</tr>
+<tr class="border-b border-black/10 dark:border-white/10">
+<td class="p-3">Computer Networks</td>
+<td class="p-3 text-black/60 dark:text-white/60">2025-03-12</td>
+<td class="p-3 text-center">
+<span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-500/20 text-green-500">Present</span>
+</td>
+</tr>
+<tr>
+<td class="p-3">Software Engineering</td>
+<td class="p-3 text-black/60 dark:text-white/60">2025-03-11</td>
+<td class="p-3 text-center">
+<span class="px-3 py-1 text-xs font-semibold rounded-full bg-red-500/20 text-red-500">Absent</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl border border-black/10 dark:border-white/10 flex flex-col">
+<h2 class="text-lg font-semibold mb-4 text-black/80 dark:text-white/80">Notifications</h2>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="bg-yellow-500/20 text-yellow-500 rounded-full p-2 mt-1">
+<span class="material-symbols-outlined text-xl">warning</span>
+</div>
+<div>
+<p class="font-semibold">Low Attendance</p>
+<p class="text-sm text-black/60 dark:text-white/60">You have low attendance in DBMS. Please attend the next class.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-primary/20 text-primary rounded-full p-2 mt-1">
+<span class="material-symbols-outlined text-xl">campaign</span>
+</div>
+<div>
+<p class="font-semibold">Upcoming Exam</p>
+<p class="text-sm text-black/60 dark:text-white/60">Your Operating Systems midterm is scheduled for next week.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-green-500/20 text-green-500 rounded-full p-2 mt-1">
+<span class="material-symbols-outlined text-xl">assignment_turned_in</span>
+</div>
+<div>
+<p class="font-semibold">Assignment Graded</p>
+<p class="text-sm text-black/60 dark:text-white/60">Your recent DSA assignment has been graded. Check your score.</p>
+</div>
+</div>
+</div>
+<button class="mt-auto pt-4 text-sm font-semibold text-primary self-start">View All Notifications</button>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Attendify Platformn - Login</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0da6f2",
+              "background-light": "#f5f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+      .form-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%239ca3af' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+        background-position: right 0.5rem center;
+        background-repeat: no-repeat;
+        background-size: 1.5em 1.5em;
+        padding-right: 2.5rem;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .dark .form-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen items-center justify-center">
+<div class="w-full max-w-md p-8">
+<div class="flex flex-col items-center mb-8">
+<div class="flex items-center gap-3 mb-2">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"> 
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">Attendify</h1>
+</div>
+<p class="text-gray-600 dark:text-gray-400">Welcome back! Please enter your details.</p>
+</div>
+<form class="space-y-6">
+<div>
+<label class="sr-only" for="email">Email or ID</label>
+<input class="w-full h-14 px-4 bg-gray-100 dark:bg-gray-800 border-2 border-transparent focus:border-primary focus:ring-0 rounded-lg text-lg placeholder-gray-500 dark:placeholder-gray-400 transition-colors" id="email" name="email" placeholder="Email or ID" type="text"/>
+</div>
+<div>
+<label class="sr-only" for="password">Password</label>
+<input class="w-full h-14 px-4 bg-gray-100 dark:bg-gray-800 border-2 border-transparent focus:border-primary focus:ring-0 rounded-lg text-lg placeholder-gray-500 dark:placeholder-gray-400 transition-colors" id="password" name="password" placeholder="Password" type="password"/>
+</div>
+<div>
+<label class="sr-only" for="role">Role</label>
+<select class="form-select appearance-none w-full h-14 px-4 bg-gray-100 dark:bg-gray-800 border-2 border-transparent focus:border-primary focus:ring-0 rounded-lg text-lg text-gray-500 dark:text-gray-400 transition-colors" id="role" name="role">
+<option disabled="" selected="">Select Role</option>
+<option value="student">Student</option>
+<option value="teacher">Teacher</option>
+<option value="admin">Hod</option>
+</select>
+</div>
+<div class="flex items-center justify-between">
+<a class="text-sm font-medium text-primary hover:underline" href="#">Forgot Password?</a>
+</div>
+<div>
+<button class="w-full h-14 flex justify-center items-center px-4 py-2 border border-transparent rounded-lg shadow-sm text-lg font-bold text-white bg-primary hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-colors" type="submit">
+              Login
+            </button>
+</div>
+</form>
+<p class="mt-8 text-center text-sm text-gray-600 dark:text-gray-400">
+          Don't have an account?
+          <a class="font-medium text-primary hover:underline" href="#">Sign Up</a>
+</p>
+</div>
+</div>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #5c81b0, #0a040b);
+      overflow: hidden;
+    }
+
+    /* Container for waves */
+    .wave-container {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    /* Single wave */
+    .wave {
+      position: absolute;
+      bottom: 0;
+      width: 200%;
+      height: 20%;
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 100% 50%;
+      animation: waveAnimation 8s linear infinite;
+    }
+
+    .wave:nth-child(2) {
+      background: rgba(255, 255, 255, 0.2);
+      animation-duration: 12s;
+      animation-delay: -3s;
+    }
+
+    .wave:nth-child(3) {
+      background: rgba(255, 255, 255, 0.15);
+      animation-duration: 18s;
+      animation-delay: -6s;
+    }
+
+    @keyframes waveAnimation {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Animated background waves -->
+  <div class="wave-container">
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+</body>
+</html>
